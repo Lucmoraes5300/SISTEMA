@@ -1,0 +1,60 @@
+{
+  "privileges": [
+    {
+      "name": "WebAccess",
+      "essential": true,
+      "parameters": [
+        "https://firestore.googleapis.com"
+      ]
+    }
+  ],
+  "dataRoles": [
+    {
+      "displayName": "RE / Usuário",
+      "name": "colabRE",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Nome Colaborador",
+      "name": "colabNome",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Endereço Completo",
+      "name": "colabEndereco",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Linha de Ônibus",
+      "name": "colabLinhaOnibus",
+      "kind": "Grouping"
+    }
+  ],
+  "objects": {
+    "configGeral": {
+      "displayName": "Configurações do Portal",
+      "properties": {
+        "mostrarCabecalho": {
+          "displayName": "Exibir Barra Superior",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    }
+  },
+  "dataViewMappings": [
+    {
+      "table": {
+        "rows": {
+          "select": [
+            { "for": { "in": "colabRE" } },
+            { "for": { "in": "colabNome" } },
+            { "for": { "in": "colabEndereco" } },
+            { "for": { "in": "colabLinhaOnibus" } }
+          ]
+        }
+      }
+    }
+  ]
+}

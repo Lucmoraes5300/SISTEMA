@@ -1,0 +1,24 @@
+{
+  "visual": {
+    "name": "gerenciadorHorasExtras",
+    "displayName": "Gerenciador Horas Extras",
+    "guid": "gerenciadorHorasExtrasMundial2026",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "Sistema de Gestao e Solicitacao de Horas Extras - Mundial",
+    "supportUrl": "https://mundial.com.br",
+    "gitHubUrl": ""
+  },
+  "author": {
+    "name": "Luccas Moraes",
+    "email": "luccas.moraes@mundial.com.br"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "externalJS": null,
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": []
+}
